@@ -1,0 +1,35 @@
+{
+  "source_id": "SRC_001",
+  "title": "Numbers, Counting and Shapes",
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "chunk_id": "SRC_001_CH_00",
+      "source_id": "SRC_001",
+      "chunk_index": 0,
+      "grade": 1,
+      "subject": "Math",
+      "topic": "Shapes",
+      "text": "A triangle has three sides. A square has four equal sides. Circles are round and have no corners."
+    },
+    {
+      "chunk_id": "SRC_001_CH_01",
+      "source_id": "SRC_001",
+      "chunk_index": 1,
+      "grade": 1,
+      "subject": "Math",
+      "topic": "Shapes",
+      "text": "A rectangle has two long sides and two short sides. A pentagon has five sides. An octagon has eight sides."
+    },
+    {
+      "chunk_id": "SRC_001_CH_02",
+      "source_id": "SRC_001",
+      "chunk_index": 2,
+      "grade": 1,
+      "subject": "Math",
+      "topic": "Counting",
+      "text": "Counting means saying numbers in order: 1, 2, 3, 4, 5. We count objects one by one to find how many there are."
+    }
+  ]
+}
+

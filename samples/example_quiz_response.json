@@ -1,0 +1,46 @@
+{
+  "_comment": "GET /quiz?topic=Shapes&difficulty=easy&limit=5&student_id=S001 — answer field is intentionally omitted",
+  "total": 2,
+  "questions": [
+    {
+      "id": 12,
+      "question": "How many sides does a triangle have?",
+      "type": "MCQ",
+      "options": ["2", "3", "4", "5"],
+      "difficulty": "easy",
+      "source_chunk_id": 1
+    },
+    {
+      "id": 13,
+      "question": "True or False: A square has four equal sides.",
+      "type": "TF",
+      "options": ["True", "False"],
+      "difficulty": "easy",
+      "source_chunk_id": 1
+    }
+  ]
+}
+
+// POST /submit-answer response example:
+// {
+//   "is_correct": true,
+//   "correct_answer": "3",
+//   "question_id": 12,
+//   "student_id": "S001",
+//   "previous_difficulty": "easy",
+//   "next_difficulty": "medium"
+// }
+
+// GET /student/S001/progress response example:
+// {
+//   "student_id": "S001",
+//   "progress": [
+//     {
+//       "student_id": "S001",
+//       "topic": "Shapes",
+//       "current_difficulty": "medium",
+//       "updated_at": "2026-03-14T14:25:00+00:00"
+//     }
+//   ]
+// }
+

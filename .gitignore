@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+peblo.db
+.DS_Store
+
+# Keep the data directory but ignore non-PDF files inside it
+data/*
+!data/.gitkeep
+!data/peblo_pdf_grade1_math_numbers.pdf
+!data/peblo_pdf_grade3_science_plants_animals.pdf
+!data/peblo_pdf_grade4_english_grammar.pdf
+
